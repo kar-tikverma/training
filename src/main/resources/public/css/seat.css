@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h3 {
+    margin: 20px 0 10px;
+    font-weight: bold;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.row-label {
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.seat {
+    width: 35px;
+    height: 35px;
+    margin: 3px;
+    border: 2px solid green;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.seat:hover {
+    transform: scale(1.1);
+}
+
+.seat.booked {
+    background: #ccc;
+    border: 2px solid #aaa;
+    cursor: not-allowed;
+}
+
+.seat.selected {
+    background: orange;
+    border: 2px solid orange;
+    color: white;
+}
+
+.gap {
+    width: 50px; /* aisle space */
+}
+
+.screen {
+    width: 70%;
+    height: 25px;
+    margin: 30px auto;
+    background: #999;
+    border-radius: 5px;
+    line-height: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+.navbar-last {
+    width: 100vw;
+    background: linear-gradient(to right, #738073, #88b669);
+    display: flex;
+    height: 3.2rem;
+    align-items: center;
+    justify-content: center;
+    gap: 16rem;
+}
+
+.navbar-last button {
+    background: none;
+    border: 2px solid #fff;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 144px;
+}
+
+.row-gap {
+    height: 25px; /* adjust gap size */
+}
